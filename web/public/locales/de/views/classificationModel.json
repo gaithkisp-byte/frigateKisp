@@ -34,7 +34,20 @@
     "error": {
       "deleteImageFailed": "Löschen fehlgeschlagen: {{errorMessage}}",
       "deleteCategoryFailed": "Klasse konnte nicht gelöscht werden: {{errorMessage}}",
-      "deleteModelFailed": "Model konnte nicht gelöscht werden: {{errorMessage}}"
+      "deleteModelFailed": "Model konnte nicht gelöscht werden: {{errorMessage}}",
+      "trainingFailedToStart": "Modelltraining konnte nicht gestartet werden: {{errorMessage}}",
+      "updateModelFailed": "Aktualisierung des Modells fehlgeschlagen: {{errorMessage}}",
+      "renameCategoryFailed": "Umbenennung der Klasse fehlgeschlagen: {{errorMessage}}"
     }
+  },
+  "deleteCategory": {
+    "title": "Klasse löschen",
+    "desc": "Möchten Sie die Klasse {{name}} wirklich löschen? Dadurch werden alle zugehörigen Bilder dauerhaft gelöscht und das Modell muss neu trainiert werden.",
+    "minClassesTitle": "Klasse kann nicht gelöscht werden",
+    "minClassesDesc": "Ein Klassifizierungsmodell benötigt mindestens zwei Klassen. Fügen Sie eine weitere Klasse hinzu, bevor Sie diese löschen."
+  },
+  "deleteModel": {
+    "title": "Klassifizierungsmodell löschen",
+    "single": "Möchten Sie {{name}} wirklich löschen? Dadurch werden alle zugehörigen Daten, einschließlich Bilder und Trainingsdaten, dauerhaft gelöscht. Diese Aktion kann nicht rückgängig gemacht werden."
   }
 }
