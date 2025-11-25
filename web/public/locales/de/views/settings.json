@@ -41,7 +41,7 @@
     "noCamera": "Keine Kamera"
   },
   "general": {
-    "title": "Allgemeine Einstellungen",
+    "title": "Einstellungen der Benutzeroberfläche",
     "liveDashboard": {
       "title": "Live Übersicht",
       "playAlertVideos": {
@@ -51,6 +51,10 @@
       "automaticLiveView": {
         "desc": "Wechsle automatisch zur Live Ansicht der Kamera, wenn einen Aktivität erkannt wurde. Wenn du diese Option deaktivierst, werden die statischen Kamerabilder auf der Liveübersicht nur einmal pro Minute aktualisiert.",
         "label": "Automatische Live Ansicht"
+      },
+      "displayCameraNames": {
+        "label": "Immer Namen der Kamera anzeigen",
+        "desc": "Kameranamen immer in einem Chip im Live-View-Dashboard für mehrere Kameras anzeigen."
       }
     },
     "storedLayouts": {
